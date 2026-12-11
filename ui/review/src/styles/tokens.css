@@ -1,0 +1,98 @@
+:root {
+  /* Light theme ("Day desk") */
+  --color-desk: #D5D9DF;
+  --color-sheet: #F5F6F7;
+  --color-paper: #FFFFFF;
+  --color-text: #14171F;
+  --color-graphite: #5A6069;
+  --color-ink: #1B2A63;
+  --color-ink-contrast: #F5F6F7;
+  --color-red: #B3362B;
+  --color-highlighter: rgba(246, 221, 75, 0.7);
+  --highlighter-blend: multiply;
+
+  /* Paper-bound marks stay real ink/red on white #FFFFFF paper in both themes */
+  --color-paper-ink: #1B2A63;
+  --color-paper-red: #B3362B;
+  --color-paper-graphite: #5A6069;
+  --color-paper-text: #14171F;
+
+  /* Derived borders, hover, scrim */
+  --color-border: rgba(27, 42, 99, 0.14);
+  --color-border-strong: rgba(27, 42, 99, 0.28);
+  --color-row-hover: rgba(27, 42, 99, 0.06);
+  --color-scrim: rgba(213, 217, 223, 0.4);
+
+  /* Typography */
+  --font-sans: "IBM Plex Sans", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 13px;
+  --text-sm: 14px;
+  --text-field: 15px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-title: 28px;
+  --leading: 1.5;
+
+  /* Shape & spacing (4px base unit) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  --radius-panel: 0px;
+  --radius-row: 0px;
+  --radius-paper: 1px;
+  --radius-control: 4px;
+
+  --row-height: 44px;
+  --target-min: 32px;
+
+  /* Physical paper contact shadow — only shadow in the entire product */
+  --shadow-paper: 0 1px 3px rgba(20, 23, 31, 0.12), 0 10px 24px rgba(20, 23, 31, 0.14);
+
+  /* Motion (always under 250ms, strictly action-triggered) */
+  --dur-check: 160ms;
+  --dur-highlight: 220ms;
+  --dur-stamp: 180ms;
+}
+
+[data-theme="dark"] {
+  --color-desk: #12151C;
+  --color-sheet: #1A1E27;
+  --color-paper: #FFFFFF;
+  --color-text: #E6E8EC;
+  --color-graphite: #9AA1AD;
+  --color-ink: #A9BBFF;
+  --color-ink-contrast: #1A1E27;
+  --color-red: #FF8A7A;
+  --color-highlighter: rgba(246, 221, 75, 0.38);
+  --highlighter-blend: multiply;
+
+  --color-border: rgba(169, 187, 255, 0.14);
+  --color-border-strong: rgba(169, 187, 255, 0.28);
+  --color-row-hover: rgba(169, 187, 255, 0.06);
+  --color-scrim: rgba(18, 21, 28, 0.4);
+}
+
+html[lang="ar"] {
+  --text-xs: 14.3px;
+  --text-sm: 15.4px;
+  --text-field: 16.5px;
+  --text-base: 17.6px;
+  --text-lg: 22px;
+  --text-title: 30.8px;
+  --leading: 1.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-check: 0ms;
+    --dur-highlight: 0ms;
+    --dur-stamp: 0ms;
+  }
+}
